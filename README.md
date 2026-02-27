@@ -1,1 +1,1 @@
-# quick-dns-switcher
+# quick-dns-switcher v1
